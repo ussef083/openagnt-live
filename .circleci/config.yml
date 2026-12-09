@@ -1,0 +1,11 @@
+version: 2.1
+jobs:
+  hello:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - run: echo openagnt live
+workflows:
+  hello:
+    jobs:
+      - hello
