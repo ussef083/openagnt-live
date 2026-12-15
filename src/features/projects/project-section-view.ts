@@ -22,3 +22,8 @@ export function saveViewForSection(section: ProjectSectionId, view: ProjectSecti
 export function viewForSection(section: ProjectSectionId): ProjectSectionView {
   return defaultViewForSection(section);
 }
+
+export function sectionViewSummary(section: ProjectSectionId) {
+  const view = viewForSection(section);
+  return view === "tiles" ? "Showing project cards as tiles" : "Showing project cards as a list";
+}
