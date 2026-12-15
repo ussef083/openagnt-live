@@ -24,3 +24,7 @@ export function persistedView(section: ProjectSectionId, current: ProjectSection
 export function persistView(section: ProjectSectionId, view: ProjectSectionView) {
   storeView(section, view);
 }
+
+export function resetSectionView(section: ProjectSectionId) {
+  persistView(section, "list");
+}
