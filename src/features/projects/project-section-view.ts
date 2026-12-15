@@ -18,3 +18,7 @@ export function defaultViewForSection(section: ProjectSectionId): ProjectSection
 export function saveViewForSection(section: ProjectSectionId, view: ProjectSectionView) {
   storeView(section, view);
 }
+
+export function viewForSection(section: ProjectSectionId): ProjectSectionView {
+  return defaultViewForSection(section);
+}
