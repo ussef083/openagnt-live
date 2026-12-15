@@ -1,4 +1,5 @@
-import type { ProjectSectionView } from "./project-section-view";
+import { readStoredView, storeView } from "./project-storage";
+import type { ProjectSectionId, ProjectSectionView } from "./project-section-view";
 
 export function nextView(view: ProjectSectionView): ProjectSectionView {
   return view === "list" ? "tiles" : "list";
@@ -6,4 +7,12 @@ export function nextView(view: ProjectSectionView): ProjectSectionView {
 
 export function viewLabel(view: ProjectSectionView) {
   return view === "list" ? "List" : "Tiles";
+}
+
+export function persistedView(section: ProjectSectionId, current: ProjectSectionView) {
+  return readStoredView(section) ?? current;
+}
+
+export function persistView(section: ProjectSectionId, view: ProjectSectionView) {
+  storeView(section, view);
 }
