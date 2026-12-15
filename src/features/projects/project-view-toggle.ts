@@ -6,7 +6,11 @@ export function nextView(view: ProjectSectionView): ProjectSectionView {
 }
 
 export function viewLabel(view: ProjectSectionView) {
-  return view === "list" ? "List" : "Tiles";
+  return view === "list" ? "List view" : "Tile view";
+}
+
+export function toggleAriaLabel(view: ProjectSectionView) {
+  return view === "list" ? "Switch to tile view" : "Switch to list view";
 }
 
 export function persistedView(section: ProjectSectionId, current: ProjectSectionView) {
