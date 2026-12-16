@@ -1,4 +1,5 @@
 version: 2.1
+# Live PR review fixtures: list and tile project views.
 jobs:
   hello:
     docker:
