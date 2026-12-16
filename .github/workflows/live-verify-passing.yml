@@ -1,0 +1,11 @@
+name: live-verify-passing
+on:
+  pull_request:
+    types: [opened, synchronize]
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Passing check
+        run: |
+          echo "live verification check passed"
