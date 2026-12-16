@@ -1,0 +1,12 @@
+name: live-verify-check
+on:
+  pull_request:
+    types: [opened, synchronize]
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Intentional failing check
+        run: |
+          echo 'Intentional failure for live verification'
+          exit 1
