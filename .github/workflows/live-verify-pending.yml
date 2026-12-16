@@ -1,0 +1,11 @@
+name: live-verify-pending
+on:
+  pull_request:
+    types: [opened, synchronize]
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Long running check
+        run: |
+          sleep 300
